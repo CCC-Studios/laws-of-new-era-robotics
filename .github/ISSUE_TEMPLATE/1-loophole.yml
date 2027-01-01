@@ -1,0 +1,29 @@
+name: Loophole
+description: A way to keep the letter of a law and break its purpose
+title: "[Loophole] "
+labels: ["loophole"]
+body:
+  - type: markdown
+    attributes:
+      value: "These laws are a draft, not in effect anywhere. A suggestion makes no one a co-author or co-owner; the author decides what goes in (see CONTRIBUTING.md)."
+  - type: input
+    id: where
+    attributes:
+      label: Version and clause
+      description: For example: v1.0, clause 3.2.4
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: The loophole
+      description: Who could use it, and how.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix
+      description: Optional: how the text could close it.
+    validations:
+      required: false
