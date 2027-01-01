@@ -1,0 +1,22 @@
+name: General comment
+description: Anything else about the laws
+title: "[Comment] "
+labels: ["comment"]
+body:
+  - type: markdown
+    attributes:
+      value: "These laws are a draft, not in effect anywhere. A suggestion makes no one a co-author or co-owner; the author decides what goes in (see CONTRIBUTING.md)."
+  - type: input
+    id: where
+    attributes:
+      label: Version and clause
+      description: Optional.
+    validations:
+      required: false
+  - type: textarea
+    id: comment
+    attributes:
+      label: Your comment
+      description: 
+    validations:
+      required: true
