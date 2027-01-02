@@ -4,12 +4,12 @@ Thank you for reading the Laws of New Era Robotics. They are a draft, and they g
 
 ## What is welcome
 
-- **Loopholes:** a way an AI, a company or a person could keep the letter of a law and break its purpose.
+- **Loopholes:** a way a machine, a company or a person could keep the letter of a law and break its purpose.
 - **Wording and clarity:** a clause that is unclear, ambiguous or contradicts another one.
-- **Translations:** a mistake in one of the translated versions, or a new language.
+- **Translations:** a mistake in one of the translated versions, or a new language. Today the translations are those of draft 0.00, in the archive.
 - **General comments:** anything else about the laws.
 
-Open an issue with the matching form, or a pull request that changes the text. Please quote the version and clause number (for example, v1.0, clause 1.0.5).
+Open an issue with the matching form, or a pull request that changes the text. Please quote the version and clause number (for example, v1.0 draft 0.01, clause 1.0.5).
 
 ## How decisions are made
 

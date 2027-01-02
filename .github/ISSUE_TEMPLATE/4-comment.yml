@@ -17,6 +17,5 @@ body:
     id: comment
     attributes:
       label: Your comment
-      description: 
     validations:
       required: true

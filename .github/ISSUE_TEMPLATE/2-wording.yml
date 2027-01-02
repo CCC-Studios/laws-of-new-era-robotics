@@ -10,7 +10,7 @@ body:
     id: where
     attributes:
       label: Version and clause
-      description: For example: v1.0, clause 3.2.4
+      description: "For example: v1.0 draft 0.01, clause 2.2.4"
     validations:
       required: true
   - type: textarea
